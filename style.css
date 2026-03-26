@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  background-color: #ffffff;
+}
+
+/* Responsive Style: Global Styles */
+header, nav, main, footer {
+  padding: 0.5rem;
+}
+/* ******************************* */
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: #0c0090;
+  text-decoration: underline;
+  font-weight: normal;
+}
+
+nav a:hover {
+  color: #ea0000;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.875rem;
+  font-style: italic;
+  color: #666;
+}
